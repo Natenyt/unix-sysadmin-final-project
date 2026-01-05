@@ -68,17 +68,17 @@ This repository contains all configuration files, scripts, and documentation for
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/mqtt.png" width="48" title="MQTT"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/nextcloud.png" width="48" title="Nextcloud"/>
+  <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/nextcloud.png" width="100" title="Nextcloud"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/moodle.png" width="48" title="Moodle"/>
+  <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/moodle.png" width="60" title="Moodle"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/orangehrm.png" width="48" title="OrangeHRM"/>
+  <img src="https://cdn.brandfetch.io/id3MWd59Uv/w/820/h/207/theme/dark/logo.png?c=1bxid64Mup7aczewSAYMX&t=1761691487948" width="180" title="OrangeHRM"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/telegram.png" width="48" title="Telegram"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/nginx-proxy-manager.png" width="48" title="Nginx Proxy Manager"/>
   &nbsp;&nbsp;
-  <img src="https://i.mt.lv/cdn/rb_v2/img/logo-mikrotik-block.svg" width="48" title="MikroTik WinBox"/>
+  <img src="https://e7.pngegg.com/pngimages/651/667/png-clipart-mikrotik-routeros-computer-icons-mikrotik-routeros-computer-network-graphical-user-interface-thumbnail.png" width="48" title="MikroTik WinBox"/>
 </p>
 
 ### Services Overview
@@ -88,7 +88,7 @@ This repository contains all configuration files, scripts, and documentation for
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/nginx-proxy-manager.png" width="24"/> | **Nginx Proxy Manager** | Reverse Proxy & SSL | 80, 443, 81 |
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/nextcloud.png" width="24"/> | **Nextcloud** | File Sharing & Collaboration | 8080 |
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/moodle.png" width="24"/> | **Moodle** | Learning Management System | 8081 |
-| <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/orangehrm.png" width="24"/> | **OrangeHRM** | HR Management | 8082 |
+| <img src="https://cdn.brandfetch.io/id3MWd59Uv/w/400/h/400/theme/dark/icon.jpeg?c=1dxbfHSJFAPEGdCLU4o5B" width="24"/> | **OrangeHRM** | HR Management | 8082 |
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/jenkins.png" width="24"/> | **Jenkins** | CI/CD Automation | 8083 |
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/wireguard.png" width="24"/> | **WireGuard** | VPN Client | - |
 | <img src="https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/mqtt.png" width="24"/> | **MQTT** | Message Protocol | - |
@@ -204,3 +204,4 @@ docker exec jenkins cat /var/jenkins_home/secrets/initialAdminPassword
   <strong>Made with ❤️ for Unix Systems Administration Course</strong><br/>
   <sub>Final Year Project 2026</sub>
 </p>
+
